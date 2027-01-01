@@ -16,6 +16,7 @@
 ### Free Online Calculators
 - [BuiltRight Academy Calculators](https://builtright-academy.vercel.app/tools) - 40+ free construction calculators (concrete, paint, roofing, drywall, electrical, HVAC, and more)
 - [Calculator.net Construction](https://www.calculator.net/construction-calculator.html) - Basic construction calculators
+- [SpanSizer](https://www.spansizer.com/) - 74 free construction calculators for concrete, roofing, lumber, drywall, electrical and landscaping materials and costs, no signup
 
 ### Estimating Software
 - [Buildertrend](https://buildertrend.com) - Construction project management with estimating
